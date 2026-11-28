@@ -1,0 +1,437 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================================
+   NaiSee — APPROVED BRIGHT-FIRST BLUE & CYAN DESIGN SYSTEM
+   Primary Reference: Ordin Editorial Tech × Bright 3D Civic Experience
+   ============================================================================ */
+
+:root {
+  /* Owner-Approved Core Palette (9-Stop Blue & Cyan Spectrum) */
+  --deep-twilight: #03045E;
+  --french-blue: #023E8A;
+  --bright-teal-blue: #0077B6;
+  --blue-green: #0096C7;
+  --turquoise-surf: #00B4D8;
+  --sky-aqua: #48CAE4;
+  --frosted-blue: #90E0EF;
+  --frosted-blue-2: #ADE8F4;
+  --light-cyan: #CAF0F8;
+
+  /* Semantic Surface & Typography Tokens — LIGHT MODE DEFAULT */
+  --background: #F6FCFE;
+  --background-alt: #EAF8FD;
+  --foreground: #03045E;
+  --foreground-secondary: #023E8A;
+  --muted: #E3F6FC;
+  --muted-foreground: #23537A;
+  --card: #FFFFFF;
+  --card-foreground: #03045E;
+  --popover: #FFFFFF;
+  --popover-foreground: #03045E;
+  --primary: #0077B6;
+  --primary-hover: #023E8A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #CAF0F8;
+  --secondary-foreground: #03045E;
+  --accent: #00B4D8;
+  --accent-foreground: #03045E;
+  --destructive: #DC2626;
+  --border: rgba(2, 62, 138, 0.13);
+  --border-strong: rgba(0, 119, 182, 0.28);
+  --ring: #0096C7;
+  --radius: 0.875rem;
+
+  /* Status Semantics */
+  --status-danger: #E11D48;
+  --status-warning: #D97706;
+  --status-success: #0D9488;
+}
+
+.dark {
+  /* Intentional Dark Theme — Balanced Slate-Blue Oceanic Architecture */
+  --background: #132238;
+  --background-alt: #1a2d47;
+  --foreground: #F0FAFD;
+  --foreground-secondary: #ADE8F4;
+  --muted: #223959;
+  --muted-foreground: #90E0EF;
+  --card: #1d314d;
+  --card-foreground: #F0FAFD;
+  --popover: #1d314d;
+  --popover-foreground: #F0FAFD;
+  --primary: #00B4D8;
+  --primary-hover: #48CAE4;
+  --primary-foreground: #03045E;
+  --secondary: #023E8A;
+  --secondary-foreground: #CAF0F8;
+  --accent: #48CAE4;
+  --accent-foreground: #03045E;
+  --destructive: #F43F5E;
+  --border: rgba(144, 224, 239, 0.16);
+  --border-strong: rgba(72, 202, 228, 0.36);
+  --ring: #48CAE4;
+}
+
+@theme inline {
+  --color-deep-twilight: var(--deep-twilight);
+  --color-french-blue: var(--french-blue);
+  --color-bright-teal: var(--bright-teal-blue);
+  --color-blue-green: var(--blue-green);
+  --color-turquoise-surf: var(--turquoise-surf);
+  --color-sky-aqua: var(--sky-aqua);
+  --color-frosted-blue: var(--frosted-blue);
+  --color-frosted-blue-2: var(--frosted-blue-2);
+  --color-light-cyan: var(--light-cyan);
+
+  --color-ink: var(--foreground);
+  --color-navy: var(--french-blue);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-background: var(--background);
+  --color-surface: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+
+  --color-danger: var(--status-danger);
+  --color-warning: var(--status-warning);
+  --color-success: var(--status-success);
+
+  --font-sans: var(--font-be-vietnam), "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "IBM Plex Mono", ui-monospace, monospace;
+
+  --ease-expo-out: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-cubic: cubic-bezier(0.66, 0, 0.34, 1);
+  --animate-shine: shine var(--duration) infinite linear;
+  @keyframes shine {
+  0% {
+    background-position: 0% 0%;
+    }
+  50% {
+    background-position: 100% 100%;
+    }
+  to {
+    background-position: 0% 0%;
+    }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color-scheme: light;
+    font-size: 16px;
+  }
+
+  html[data-text-size="small"] {
+    font-size: 14px;
+  }
+
+  html[data-text-size="normal"] {
+    font-size: 16px;
+  }
+
+  html[data-text-size="large"] {
+    font-size: 18px;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background-color: #00B4D8;
+    color: #03045E;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom Browser Scrollbar (Craft Floor Compliance) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #90E0EF, #0096C7);
+  border-radius: 9999px;
+  border: 2px solid var(--background);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #023E8A, #00B4D8);
+}
+
+/* Tabular Numbers for Metrics, Odometers & Coordinates */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================================
+   FLUID FULL-WIDTH CONTAINER SYSTEM (2133px Ultrawide → 360px Mobile)
+   ============================================================================ */
+.cp-container {
+  width: 100%;
+  max-width: min(94vw, 1880px);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 2.6vw, 3.25rem);
+}
+
+.cp-container-wide {
+  width: 100%;
+  max-width: min(96.5vw, 2040px);
+  margin-inline: auto;
+  padding-inline: clamp(0.75rem, 2vw, 2.5rem);
+}
+
+/* ============================================================================
+   ARCHITECTURAL GRIDS & ATMOSPHERIC SURFACES
+   ============================================================================ */
+.bg-civic-grid {
+  background-size: 44px 44px;
+  background-image:
+    linear-gradient(to right, rgba(0, 119, 182, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 119, 182, 0.065) 1px, transparent 1px);
+}
+
+.dark .bg-civic-grid {
+  background-image:
+    linear-gradient(to right, rgba(72, 202, 228, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(72, 202, 228, 0.07) 1px, transparent 1px);
+}
+
+.bg-tech-grid {
+  background-size: 32px 32px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+.bg-tech-grid-light {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(2, 62, 138, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 62, 138, 0.055) 1px, transparent 1px);
+}
+
+/* Controlled Glass Surface */
+.cp-glass {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(0, 150, 199, 0.18);
+  box-shadow: 0 12px 36px -8px rgba(3, 4, 94, 0.08);
+}
+
+.dark .cp-glass {
+  background: rgba(4, 22, 70, 0.82);
+  border: 1px solid rgba(72, 202, 228, 0.22);
+  box-shadow: 0 16px 44px -8px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================================================
+   ANIMATED MAP PERIMETER LIGHT SWEEP (Feedback 08)
+   ============================================================================ */
+@property --cp-border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes cp-border-orbit {
+  to {
+    --cp-border-angle: 360deg;
+  }
+}
+
+.cp-map-light-frame {
+  position: relative;
+  padding: 2px;
+  border-radius: 1.5rem;
+  background: conic-gradient(
+    from var(--cp-border-angle),
+    rgba(144, 224, 239, 0.25) 0%,
+    rgba(0, 180, 216, 0.95) 14%,
+    rgba(72, 202, 228, 1) 20%,
+    rgba(202, 240, 248, 0.9) 24%,
+    rgba(2, 62, 138, 0.16) 38%,
+    rgba(144, 224, 239, 0.22) 65%,
+    rgba(0, 150, 199, 0.85) 82%,
+    rgba(144, 224, 239, 0.25) 100%
+  );
+  animation: cp-border-orbit 9s linear infinite;
+  box-shadow:
+    0 24px 64px -16px rgba(2, 62, 138, 0.16),
+    0 0 28px -6px rgba(0, 180, 216, 0.24);
+}
+
+.dark .cp-map-light-frame {
+  box-shadow:
+    0 28px 72px -14px rgba(0, 0, 0, 0.65),
+    0 0 34px -4px rgba(0, 180, 216, 0.34);
+}
+
+/* Pulsing Signal Dot & Marquee */
+@keyframes signal-ping {
+  0% { transform: scale(0.9); opacity: 0.9; }
+  70% { transform: scale(2.4); opacity: 0; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+
+.animate-signal {
+  animation: signal-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-33.333333%); }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+/* QR Laser Beam Sweep */
+@keyframes cp-qr-scan {
+  0%, 100% { transform: translateY(8px); opacity: 0.85; }
+  50% { transform: translateY(216px); opacity: 1; }
+}
+
+.animate-qr-beam {
+  animation: cp-qr-scan 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Accessibility: Large-text mode for Senior Citizens */
+html.text-lg-mode {
+  font-size: 118%;
+}
+html.text-lg-mode body {
+  line-height: 1.7;
+}
+html.text-lg-mode button,
+html.text-lg-mode input,
+html.text-lg-mode textarea,
+html.text-lg-mode select {
+  min-height: 48px;
+}
+
+/* Accessibility: High-contrast mode */
+html.high-contrast-mode {
+  --border: rgba(3, 4, 94, 0.45);
+  --border-strong: rgba(3, 4, 94, 0.75);
+  --muted-foreground: #03045e;
+}
+html.dark.high-contrast-mode {
+  --border: rgba(144, 224, 239, 0.55);
+  --border-strong: rgba(202, 240, 248, 0.85);
+  --muted-foreground: #ffffff;
+}
+html.high-contrast-mode body {
+  font-weight: 500;
+}
+html.high-contrast-mode button,
+html.high-contrast-mode a,
+html.high-contrast-mode input,
+html.high-contrast-mode select,
+html.high-contrast-mode textarea {
+  outline-offset: 2px;
+}
+
+/* Leaflet + Supercluster Integration Polish */
+.cham-pho-cluster-icon {
+  background: transparent;
+  border: none;
+}
+.cham-pho-marker-tooltip {
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #03045E !important;
+  border: 1px solid rgba(0, 180, 216, 0.35) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px -5px rgba(2, 62, 138, 0.2) !important;
+  padding: 4px 8px !important;
+}
+.dark .cham-pho-marker-tooltip {
+  background: rgba(4, 22, 70, 0.96) !important;
+  color: #CAF0F8 !important;
+  border: 1px solid rgba(72, 202, 228, 0.4) !important;
+}
+.cham-pho-marker-tooltip::before {
+  border-top-color: rgba(0, 180, 216, 0.45) !important;
+}
+.leaflet-container {
+  font-family: inherit !important;
+  outline: none;
+  border-radius: inherit;
+  z-index: 1;
+  background: #EAF8FD !important;
+}
+.leaflet-tile-pane {
+  filter: brightness(1.02) saturate(1.05);
+}
+.leaflet-top, .leaflet-bottom {
+  z-index: 400 !important;
+}
+
+/* Magic UI AnimatedThemeToggler View Transitions */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-magicui-theme-vt="active"]::view-transition-new(root) {
+  clip-path: var(--magicui-theme-vt-clip-from, circle(0% at 50% 50%));
+}
+
+/* LocalBulletin Gentle Marquee Ticker */
+@keyframes marquee-gentle {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-gentle {
+  animation: marquee-gentle 38s linear infinite;
+  will-change: transform;
+}
+
+.group:hover .animate-marquee-gentle,
+.group:active .animate-marquee-gentle {
+  animation-play-state: paused;
+}
+
+/* Strict Reduced-Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .cp-map-light-frame {
+    animation: none !important;
+  }
+}

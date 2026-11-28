@@ -1,0 +1,24 @@
+{
+  "name": "cham-pho-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NaiSee — Smart City Incident Reporting Platform (Workspace Root)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DIIX-Program/NaiSee.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm --prefix NaiSee run dev --",
+    "build": "npm --prefix NaiSee run build --",
+    "start": "npm --prefix NaiSee run start --",
+    "lint": "npm --prefix NaiSee run lint --",
+    "typecheck": "npm --prefix NaiSee run typecheck --",
+    "check": "npm --prefix NaiSee run check"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.18.1"
+  }
+}

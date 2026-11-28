@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Next.js build outputs & caches
+.next/
+*/.next/
+out/
+*/out/
+.turbo/
+*/.turbo/
+*.tsbuildinfo
+*/*.tsbuildinfo
+
+# Chrome temporary profiles & debug logs
+chrome-temp/
+*.log
+
+# Scrap and external cloner tools
+ai-website-cloner-template/
+impeccable/
+liquid-glass/
+ponytail/
+
+# Scrap analysis files from scraper
+14islands.css
+14islands.html
+ordin-all.css
+ordin.css
+ordin.html
+analyze.js
+extract-css.js
+capture.js
+capture-sections.js
+capture-all-viewports.js
+test-interactions.js
+
+# Environment variables
+.env
+.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+/NaiSee_UI_Handoff_v2
+.vercel
+.env*
+!/NaiSee/.env.example

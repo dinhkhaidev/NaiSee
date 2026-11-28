@@ -1,0 +1,461 @@
+.previewBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.compactVoice {
+  display: grid;
+  gap: 8px;
+}
+
+.voiceStrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--tint);
+}
+
+.voiceStrip[data-recording="true"] {
+  border-color: #b91c1c;
+  background: color-mix(in srgb, #b91c1c 6%, var(--surface));
+}
+
+.compactVoice .micBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  background: var(--blue);
+  color: var(--on-blue);
+  font-size: .95em;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.compactVoice .micBtn:hover {
+  background: color-mix(in srgb, var(--blue) 88%, var(--text));
+}
+
+.compactVoice .micBtn[aria-pressed="true"] {
+  background: #b91c1c;
+  border-color: #b91c1c;
+  color: #fff;
+}
+
+.compactVoice .micBtn:disabled {
+  opacity: .75;
+  cursor: default;
+}
+
+.voiceDesc {
+  margin: 0;
+  flex: 1 1 200px;
+  font-size: .9em;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.compactVoice .ttsToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .86em;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.compactVoice .ttsToggle[aria-pressed="true"] {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.voiceForm {
+  display: grid;
+  gap: 6px;
+}
+
+.voiceForm label {
+  font-size: .93em;
+  color: var(--muted);
+}
+
+.searchRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.searchRow input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--muted);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.reopenBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  background: var(--tint);
+  font-size: .92em;
+  color: var(--blue);
+}
+
+.reopenBtn {
+  min-height: 36px;
+  padding: 5px 12px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  background: var(--blue);
+  color: var(--on-blue);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nativeDialog {
+  width: min(calc(100% - 24px), 460px);
+  max-height: 86dvh;
+  margin: auto;
+  padding: 0;
+  border: 1.5px solid var(--blue);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 20px 48px rgba(3, 4, 94, 0.28);
+  overflow: auto;
+}
+
+.nativeDialog:not([open]) {
+  display: none;
+}
+
+.nativeDialog::backdrop {
+  background: rgba(3, 4, 94, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.modalCard {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  color: var(--text);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.modalHeader strong {
+  font-size: 1.05em;
+  color: var(--blue);
+}
+
+.modalHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.modalCard .closeModalBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  min-height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.modalLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 8px;
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.modalBody {
+  display: grid;
+  gap: 12px;
+}
+
+@media (max-width: 520px) {
+  .nativeDialog {
+    width: 100%;
+    max-width: 100%;
+    margin: auto 0 0;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 0;
+  }
+
+  .modalCard {
+    padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  }
+}
+
+.spokenQuote {
+  margin: 0;
+  font-size: .9em;
+  color: var(--muted);
+}
+
+.spokenQuote span {
+  color: var(--text);
+  font-style: italic;
+}
+
+.reasoningLine {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0;
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: var(--tint);
+  color: var(--blue);
+  font-size: .92em;
+  line-height: 1.35;
+}
+
+.reasoningLine svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.proposedAddress {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.proposedAddress svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--blue);
+}
+
+.proposedAddress strong,
+.confirmedText strong {
+  display: block;
+  line-height: 1.35;
+}
+
+.proposedAddress small,
+.confirmedText small {
+  display: block;
+  color: var(--muted);
+  font-size: .88em;
+}
+
+.confirmQuestion {
+  margin: 0;
+  font-size: 1.04em;
+  font-weight: 700;
+  color: var(--blue);
+  line-height: 1.4;
+}
+
+.modalCard .speakBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--blue);
+  font-size: .88em;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.confirmActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 420px) {
+  .confirmActions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.yesBtn,
+.noBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.yesBtn {
+  border: 1px solid #24694e;
+  background: #24694e;
+  color: #fff;
+}
+
+.yesBtn:hover {
+  filter: brightness(0.92);
+}
+
+.noBtn {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.noBtn:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.narrowingBlock {
+  display: grid;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--line);
+}
+
+.narrowingBlock small {
+  color: var(--muted);
+  font-size: .88em;
+}
+
+.confirmedBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--step-complete);
+  border-radius: 8px;
+  background: var(--complete-bg);
+}
+
+.confirmedText {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--text);
+}
+
+.confirmedText svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--step-complete);
+}
+
+.resetConfirmBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clarifyPanel {
+  display: grid;
+  gap: 9px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--warning-line);
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.clarifyQuestion {
+  margin: 0;
+  flex: 1 1 220px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.quickPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.quickPill,
+.quickPillSecondary {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.quickPill {
+  border: 1px solid var(--blue);
+  background: var(--surface);
+  color: var(--blue);
+}
+
+.quickPill:hover {
+  background: var(--tint);
+}
+
+.quickPillSecondary {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+}

@@ -1,0 +1,1180 @@
+{
+  "homepage": {
+    "title": "Trang chủ — Cổng công dân Hà Nội | iHanoi",
+    "description": "Kết nối người dân và chính quyền Hà Nội. Tra cứu phản ánh, dịch vụ, cập nhật thông tin Thành phố.",
+    "navLinks": [
+      {
+        "text": "Trang chủ",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "classes": "active"
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "classes": ""
+      },
+      {
+        "text": "Tin tức",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+        "classes": ""
+      },
+      {
+        "text": "Ứng dụng liên kết",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+        "classes": ""
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "classes": ""
+      },
+      {
+        "text": "Giới thiệu",
+        "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+        "classes": ""
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "classes": ""
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "classes": ""
+      },
+      {
+        "text": "Tin tức",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+        "classes": ""
+      },
+      {
+        "text": "Ứng dụng liên kết",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+        "classes": ""
+      },
+      {
+        "text": "Giới thiệu",
+        "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+        "classes": ""
+      },
+      {
+        "text": "Trang chủ",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "classes": "active"
+      },
+      {
+        "text": "Phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "classes": ""
+      },
+      {
+        "text": "Bản đồ",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "classes": ""
+      },
+      {
+        "text": "Trợ lý",
+        "href": "https://congdanso.hanoi.gov.vn/tro-ly",
+        "classes": ""
+      },
+      {
+        "text": "Tài khoản",
+        "href": "https://congdanso.hanoi.gov.vn/tai-khoan",
+        "classes": ""
+      }
+    ],
+    "allLinks": [
+      {
+        "text": "Bỏ qua đến nội dung chính",
+        "href": "https://congdanso.hanoi.gov.vn/#main-content",
+        "title": ""
+      },
+      {
+        "text": "",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "Trang chủ",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "title": ""
+      },
+      {
+        "text": "Tin tức",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+        "title": ""
+      },
+      {
+        "text": "Ứng dụng liên kết",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+        "title": ""
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "title": ""
+      },
+      {
+        "text": "Giới thiệu",
+        "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+        "title": ""
+      },
+      {
+        "text": "",
+        "href": "https://ngaycongdanso.vneid.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "",
+        "href": "https://www.binhdanhocvuso.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "",
+        "href": "https://smartcitysummit.vn/",
+        "title": ""
+      },
+      {
+        "text": "",
+        "href": "https://forms.gle/FLXNWJ36cLVumEa6A",
+        "title": ""
+      },
+      {
+        "text": "DỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc/alarm-6148",
+        "title": ""
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "title": ""
+      },
+      {
+        "text": "Phản ánh thủ tục hành chính",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh-tthc",
+        "title": ""
+      },
+      {
+        "text": "Thông tin cảnh báo",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=alarm",
+        "title": ""
+      },
+      {
+        "text": "Thông tin truyền thông",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=media",
+        "title": ""
+      },
+      {
+        "text": "Cảnh báo thủ đoạn tội phạm",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=crime",
+        "title": ""
+      },
+      {
+        "text": "Tín dụng chính sách",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=credit",
+        "title": ""
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "title": ""
+      },
+      {
+        "text": "Xem tất cả",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+        "title": ""
+      },
+      {
+        "text": "Hanoi Next",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung/4",
+        "title": ""
+      },
+      {
+        "text": "Mở ứng dụng",
+        "href": "https://conghotro.hanoi.gov.vn/nguoidung/login",
+        "title": ""
+      },
+      {
+        "text": "Trường học số Quốc gia",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung/2",
+        "title": ""
+      },
+      {
+        "text": "Mở ứng dụng",
+        "href": "https://truonghocsoquocgia.vn/api/ihanoi/authorize",
+        "title": ""
+      },
+      {
+        "text": "HanoiGo",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung/1",
+        "title": ""
+      },
+      {
+        "text": "Mở ứng dụng",
+        "href": "https://hanoigo.hanoi.gov.vn/api/auth/ihanoi/oauth/redirect",
+        "title": ""
+      },
+      {
+        "text": "Xem tất cả",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVăn minh đô thị\nlấn chiếm vỉa hè, lòng đường và gây ô nhiễm môi trường (khói thải)\nBún Chả 232, Yên Hòa, Phường Yên Hòa, Thành phố Hà Nội\n10 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/362979",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVăn minh đô thị\nÔ tô đậu kém ý thức\n2QCV+6RP, Phường Yên Hòa, Thành phố Hà Nội\n10 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/362889",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVệ sinh môi trường\nNgười dân khu G5 đun bếp than để khói hun mấy trăm học sinh cả trường mầm non Hoạ Mi\nTrường Mầm non Họa Mi, G5 Nguyên Hồng, Phường Giảng Võ, Thành phố Hà Nội\n21 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/357636",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVăn minh đô thị\nChiếm đất công để kinh danh\nE7-e2, Phường Giảng Võ, Thành phố Hà Nội\n16 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/360410",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVăn minh đô thị\nXe đậu ngã 3 gây khuất tầm nhìn và ùn tắc\nChung Cư 30T2, 2Q9Q+3MQ, Phường Yên Hòa, Thành phố Hà Nội\n8 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/363997",
+        "title": ""
+      },
+      {
+        "text": "Đã xử lý\nVăn minh đô thị\nBãi xe trái phép/ thu lậu tại cổng trường phụ Ams-Sau KS Grand Plaza gây nhức nhối\nCổng Phụ trường Ams, Phường Yên Hòa, Thành phố Hà Nội\n5 ngày trước\n0 bình luận",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh/365956",
+        "title": ""
+      },
+      {
+        "text": "Xem tất cả",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh-tthc",
+        "title": ""
+      },
+      {
+        "text": "Thủ tục hành chính\nĐã xử lý\nKhông cập nhật tình trạng hôn nhân\n\nTôi kết hôn từ 2022 nhưng tình trạng hôn nhân chưa cập nhật trên VNeID. Tôi đã gửi giấy CNKH vào mục “Cung cấp thông tin cho CQCN” trên VNeID từ 9/11 mà tới giờ chưa được xử lý, làm ảnh hưởng tới thời gian đăng ký khai sinh cho con tôi. Kính đề nghị cơ quan chức năng xử lý sớm.\n\n5 giờ trước\nXem chi tiết",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261120.0062",
+        "title": ""
+      },
+      {
+        "text": "Thủ tục hành chính\nĐã xử lý\nChậm sử lý hồ sơ đăng ký biến động đất đai\n\nKính gửi lãnh đạo ủy ban nhân dân xã chuyên mỹ tôi tên là Lê Quang Dũng sdt 038****089 số cccd [Thông tin đã ẩn] tôi có mã hồ sơ H26.163-261002-0003 được tiếp nhận tại điểm hỗ trợ dịch vụ công số chuyên mỹ ngày 2/10/2026 ngày hẹn trả kết quả trực tuyến 30/10/2026. ngày hẹn trả kết quả theo giấy hẹn là 27/11/2026 . qua kiểm tra theo dõi trạng thái sử lý hồ sơ trực tuyến đáng chú ý hôm nay đã là ngày 30/10/2026 tôi vẫn thấy hồ sơ mới đang ở bước 3 chuyên viên sử lý hồ sơ /21 bước. Vậy tôi kính trình lãnh đạo ủy ban xã chuyên mỹ đôn đốc bộ phận có chuyên môn đâỷ nhanh tiến trình thực hiện hồ sơ cho công dân. Nếu có vướng mắc, thiếu sót đề nghị Bộ phận có chuyên môn trả lời và hướng dẫn công dân bằng văn bản để công dân tiếp tục được thực hiện hồ sơ. Tránh việc công dân phải đi lại nhiều lần. Trân trọng\n\n5 giờ trước\nXem chi tiết",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261030.0043",
+        "title": ""
+      },
+      {
+        "text": "Thủ tục hành chính\nĐã xử lý\nPhản ánh trậm trễ chốt sổ bhyt cho công nhân\n\nChước tôi có làm việc công nhân bánh mì ở hộ kinh doanh [Họ tên đã ẩn] số 1 ngách 99trên 88 phố trần quí cáp phường văn miếu quốc tử giám nay đã nghỉ việc được ba tháng gọi điện liên lạc đề nghị chốt sổ rất nhiều lần mà nhân viên cứ lần lượt mãi ko biết khi nào mới song thủ tục để nộp vào chỗ làm mới chúng tôi làm công nhân cũng không biết là hộ kinh doanh này đã nộp bảo hiểm cho chúng tôi chưa mà lâu vậy tưi thấy hộ kinh doanh này làm ăn cũng ko được minh bạch lắm vì trong khoảng ba năm đã đổi ba tên khác nhau vậy kính mong cơ quan có thẩm quyền của thành phố sác minh xem tại sao lại có việc trậm trễ lâu vậy cứ kiểu này còn ai thiết tha đóng bảo hiểm nữa tôi xin trân thành cảm ơn\n\n2 giờ trước\nXem chi tiết",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261031.0093",
+        "title": ""
+      },
+      {
+        "text": "Xem tất cả",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin",
+        "title": ""
+      },
+      {
+        "text": "Tin tức - sự kiện nổi bật · 3 phút trước\nChủ tịch UBND Thành phố trực tiếp chỉ đạo công tác cứu nạn vụ sập nhà trên phố Nguyễn Văn Tuyết",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261124105619271",
+        "title": ""
+      },
+      {
+        "text": "Tin tức - sự kiện nổi bật · 5 giờ trước\nThông tin chỉ đạo, điều hành của UBND Thành phố, Chủ tịch UBND thành phố Hà Nội (ngày 23/11/2026)",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123230831512",
+        "title": ""
+      },
+      {
+        "text": "Chỉ đạo của UBND thành phố Hà Nội · 14 giờ trước\nBan hành định mức kinh tế - kỹ thuật sản xuất vật liệu tái chế từ chất thải rắn xây dựng trong phá dỡ công trình",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123150916462",
+        "title": ""
+      },
+      {
+        "text": "Chỉ đạo của UBND thành phố Hà Nội · 14 giờ trước\nChuẩn bị tổ chức các hoạt động Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123085808606",
+        "title": ""
+      },
+      {
+        "text": "Chỉ đạo của UBND thành phố Hà Nội · 14 giờ trước\nXếp hạng 05 di tích lịch sử - văn hóa và danh lam thắng cảnh",
+        "href": "https://congdanso.hanoi.gov.vn/cong-thong-tin/426112308585524",
+        "title": ""
+      },
+      {
+        "text": "Xem tất cả",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+        "title": ""
+      },
+      {
+        "text": "Thông tin cảnh báo\nDỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)\n\n24/11/2026",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc/alarm-6148",
+        "title": ""
+      },
+      {
+        "text": "Thông tin truyền thông\nTình hình dịch bệnh trên địa bàn thành phố Hà Nội từ ngày 13/11 đến ngày 20/11\n\n23/11/2026",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc/media-6147",
+        "title": ""
+      },
+      {
+        "text": "Thông tin truyền thông\n⚠️Thông báo phân luồng giao thông phục vụ Chương trình nghệ thuật đặc biệt chào mừng Ngày Văn hóa Việt Nam năm 2026\n\n23/11/2026",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc/media-6146",
+        "title": ""
+      },
+      {
+        "text": "Cổng công dân Hà Nội",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "024 1022 (Nhánh 8)",
+        "href": "tel:0241022",
+        "title": ""
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "title": ""
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "title": ""
+      },
+      {
+        "text": "Tin tức",
+        "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+        "title": ""
+      },
+      {
+        "text": "Ứng dụng liên kết",
+        "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+        "title": ""
+      },
+      {
+        "text": "Giới thiệu",
+        "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+        "title": ""
+      },
+      {
+        "text": "App Store",
+        "href": "https://apps.apple.com/vn/app/hanoi-hub/id6470901306",
+        "title": ""
+      },
+      {
+        "text": "Google Play",
+        "href": "https://play.google.com/store/apps/details?id=com.viettel.citizens.hanoi",
+        "title": ""
+      },
+      {
+        "text": "Trang chủ",
+        "href": "https://congdanso.hanoi.gov.vn/",
+        "title": ""
+      },
+      {
+        "text": "Phản ánh",
+        "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+        "title": ""
+      },
+      {
+        "text": "Bản đồ",
+        "href": "https://congdanso.hanoi.gov.vn/ban-do",
+        "title": ""
+      },
+      {
+        "text": "Trợ lý",
+        "href": "https://congdanso.hanoi.gov.vn/tro-ly",
+        "title": ""
+      },
+      {
+        "text": "Tài khoản",
+        "href": "https://congdanso.hanoi.gov.vn/tai-khoan",
+        "title": ""
+      }
+    ],
+    "headings": {
+      "h1s": [],
+      "h2s": [
+        "Tiện ích dành cho bạn",
+        "Ứng dụng liên kết với iHanoi",
+        "Phản ánh mới nhất",
+        "Phản ánh thủ tục hành chính",
+        "Cổng thông tin thành phố",
+        "Tin tức nổi bật",
+        "iHanoi trong những con số"
+      ],
+      "h3s": [
+        "Hanoi Next",
+        "Trường học số Quốc gia",
+        "HanoiGo",
+        "lấn chiếm vỉa hè, lòng đường và gây ô nhiễm môi trường (khói thải)",
+        "Ô tô đậu kém ý thức",
+        "Người dân khu G5 đun bếp than để khói hun mấy trăm học sinh cả trường mầm non Hoạ Mi",
+        "Chiếm đất công để kinh danh",
+        "Xe đậu ngã 3 gây khuất tầm nhìn và ùn tắc",
+        "Bãi xe trái phép/ thu lậu tại cổng trường phụ Ams-Sau KS Grand Plaza gây nhức nhối",
+        "Không cập nhật tình trạng hôn nhân",
+        "Chậm sử lý hồ sơ đăng ký biến động đất đai",
+        "Phản ánh trậm trễ chốt sổ bhyt cho công nhân",
+        "Chủ tịch UBND Thành phố trực tiếp chỉ đạo công tác cứu nạn vụ sập nhà trên phố Nguyễn Văn Tuyết",
+        "Thông tin chỉ đạo, điều hành của UBND Thành phố, Chủ tịch UBND thành phố Hà Nội (ngày 23/11/2026)",
+        "Ban hành định mức kinh tế - kỹ thuật sản xuất vật liệu tái chế từ chất thải rắn xây dựng trong phá dỡ công trình",
+        "Chuẩn bị tổ chức các hoạt động Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027",
+        "Xếp hạng 05 di tích lịch sử - văn hóa và danh lam thắng cảnh",
+        "DỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)",
+        "Tình hình dịch bệnh trên địa bàn thành phố Hà Nội từ ngày 13/11 đến ngày 20/11",
+        "⚠️Thông báo phân luồng giao thông phục vụ Chương trình nghệ thuật đặc biệt chào mừng Ngày Văn hóa Việt Nam năm 2026",
+        "Thống kê kết quả xử lý",
+        "Thống kê mức độ hài lòng",
+        "Thống kê truy cập",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ]
+    },
+    "cards": [
+      {
+        "text": "Đăng nhập",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 px-4 py-2"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 mobile-menu-toggle"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot selected"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9 carousel-dot"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9"
+      },
+      {
+        "text": "",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-9 w-9"
+      },
+      {
+        "text": "Phản ánh hiện trường\nPhản ánh thủ tục hành chính\nThông tin cảnh báo\nThông tin truyền thông\nCảnh báo thủ đoạn tội phạm\nTín dụng chính sách\nBản đồ phản ",
+        "className": "utility-grid"
+      },
+      {
+        "text": "Phản ánh hiện trường",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Phản ánh thủ tục hành chính",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Thông tin cảnh báo",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Thông tin truyền thông",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Cảnh báo thủ đoạn tội phạm",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Tín dụng chính sách",
+        "className": "utility-tile"
+      },
+      {
+        "text": "Bản đồ phản ánh",
+        "className": "utility-tile"
+      },
+      {
+        "text": "iHanoiID\nHanoi Next\n\nSở Khoa học & Công nghệ\n\nMở ứng dụng",
+        "className": "linked-app-card"
+      },
+      {
+        "text": "iHanoiID",
+        "className": "flex justify-between items-start"
+      },
+      {
+        "text": "Mở ứng dụng",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 px-4 py-2 app-open"
+      },
+      {
+        "text": "iHanoiID\nTrường học số Quốc gia\n\nMobifone\n\nMở ứng dụng",
+        "className": "linked-app-card"
+      },
+      {
+        "text": "iHanoiID",
+        "className": "flex justify-between items-start"
+      },
+      {
+        "text": "Mở ứng dụng",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 px-4 py-2 app-open"
+      },
+      {
+        "text": "iHanoiID\nHanoiGo\n\nSở Khoa học & Công nghệ\n\nMở ứng dụng",
+        "className": "linked-app-card"
+      },
+      {
+        "text": "iHanoiID",
+        "className": "flex justify-between items-start"
+      },
+      {
+        "text": "Mở ứng dụng",
+        "className": "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 px-4 py-2 app-open"
+      }
+    ],
+    "buttons": [
+      "Đăng nhập",
+      "Tất cả",
+      "An ninh trật tự",
+      "Trật tự xây dựng",
+      "Văn minh đô thị",
+      "Vệ sinh môi trường",
+      "Giao thông",
+      "An toàn thực phẩm",
+      "Cháy nổ",
+      "Phòng chống tội phạm",
+      "Bão, lũ",
+      "Dân sinh xã hội khác"
+    ],
+    "styles": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "bodyColor": "rgb(53, 55, 57)",
+      "fontFamily": "Inter, sans-serif",
+      "headerBg": "oklch(1 0 0)"
+    }
+  },
+  "surveyedPages": [
+    {
+      "url": "https://congdanso.hanoi.gov.vn/",
+      "title": "Trang chủ — Cổng công dân Hà Nội | iHanoi",
+      "navLinks": [
+        {
+          "text": "Trang chủ",
+          "href": "https://congdanso.hanoi.gov.vn/",
+          "classes": "active"
+        },
+        {
+          "text": "Phản ánh hiện trường",
+          "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+          "classes": ""
+        },
+        {
+          "text": "Tin tức",
+          "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+          "classes": ""
+        },
+        {
+          "text": "Ứng dụng liên kết",
+          "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+          "classes": ""
+        },
+        {
+          "text": "Bản đồ phản ánh",
+          "href": "https://congdanso.hanoi.gov.vn/ban-do",
+          "classes": ""
+        },
+        {
+          "text": "Giới thiệu",
+          "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+          "classes": ""
+        },
+        {
+          "text": "Phản ánh hiện trường",
+          "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+          "classes": ""
+        },
+        {
+          "text": "Bản đồ phản ánh",
+          "href": "https://congdanso.hanoi.gov.vn/ban-do",
+          "classes": ""
+        },
+        {
+          "text": "Tin tức",
+          "href": "https://congdanso.hanoi.gov.vn/tin-tuc",
+          "classes": ""
+        },
+        {
+          "text": "Ứng dụng liên kết",
+          "href": "https://congdanso.hanoi.gov.vn/ung-dung",
+          "classes": ""
+        },
+        {
+          "text": "Giới thiệu",
+          "href": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+          "classes": ""
+        },
+        {
+          "text": "Trang chủ",
+          "href": "https://congdanso.hanoi.gov.vn/",
+          "classes": "active"
+        },
+        {
+          "text": "Phản ánh",
+          "href": "https://congdanso.hanoi.gov.vn/phan-anh",
+          "classes": ""
+        },
+        {
+          "text": "Bản đồ",
+          "href": "https://congdanso.hanoi.gov.vn/ban-do",
+          "classes": ""
+        },
+        {
+          "text": "Trợ lý",
+          "href": "https://congdanso.hanoi.gov.vn/tro-ly",
+          "classes": ""
+        },
+        {
+          "text": "Tài khoản",
+          "href": "https://congdanso.hanoi.gov.vn/tai-khoan",
+          "classes": ""
+        }
+      ],
+      "headings": {
+        "h1s": [],
+        "h2s": [
+          "Tiện ích dành cho bạn",
+          "Ứng dụng liên kết với iHanoi",
+          "Phản ánh mới nhất",
+          "Phản ánh thủ tục hành chính",
+          "Cổng thông tin thành phố",
+          "Tin tức nổi bật",
+          "iHanoi trong những con số"
+        ],
+        "h3s": [
+          "Hanoi Next",
+          "Trường học số Quốc gia",
+          "HanoiGo",
+          "lấn chiếm vỉa hè, lòng đường và gây ô nhiễm môi trường (khói thải)",
+          "Ô tô đậu kém ý thức",
+          "Người dân khu G5 đun bếp than để khói hun mấy trăm học sinh cả trường mầm non Hoạ Mi",
+          "Chiếm đất công để kinh danh",
+          "Xe đậu ngã 3 gây khuất tầm nhìn và ùn tắc",
+          "Bãi xe trái phép/ thu lậu tại cổng trường phụ Ams-Sau KS Grand Plaza gây nhức nhối",
+          "Không cập nhật tình trạng hôn nhân",
+          "Chậm sử lý hồ sơ đăng ký biến động đất đai",
+          "Phản ánh trậm trễ chốt sổ bhyt cho công nhân",
+          "Chủ tịch UBND Thành phố trực tiếp chỉ đạo công tác cứu nạn vụ sập nhà trên phố Nguyễn Văn Tuyết",
+          "Thông tin chỉ đạo, điều hành của UBND Thành phố, Chủ tịch UBND thành phố Hà Nội (ngày 23/11/2026)",
+          "Ban hành định mức kinh tế - kỹ thuật sản xuất vật liệu tái chế từ chất thải rắn xây dựng trong phá dỡ công trình",
+          "Chuẩn bị tổ chức các hoạt động Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027",
+          "Xếp hạng 05 di tích lịch sử - văn hóa và danh lam thắng cảnh",
+          "DỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)",
+          "Tình hình dịch bệnh trên địa bàn thành phố Hà Nội từ ngày 13/11 đến ngày 20/11",
+          "⚠️Thông báo phân luồng giao thông phục vụ Chương trình nghệ thuật đặc biệt chào mừng Ngày Văn hóa Việt Nam năm 2026",
+          "Thống kê kết quả xử lý",
+          "Thống kê mức độ hài lòng",
+          "Thống kê truy cập",
+          "Liên kết nhanh",
+          "Tải ứng dụng iHanoi"
+        ]
+      },
+      "buttons": [
+        "Đăng nhập",
+        "Tất cả",
+        "An ninh trật tự",
+        "Trật tự xây dựng",
+        "Văn minh đô thị",
+        "Vệ sinh môi trường",
+        "Giao thông",
+        "An toàn thực phẩm",
+        "Cháy nổ",
+        "Phòng chống tội phạm",
+        "Bão, lũ",
+        "Dân sinh xã hội khác"
+      ],
+      "category": "homepage"
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/phan-anh",
+      "category": "reports",
+      "title": "Phản ánh hiện trường | iHanoi",
+      "h1s": [
+        "Phản ánh hiện trường"
+      ],
+      "h2s": [],
+      "h3s": [
+        "Bãi đỗ xe tự phát trong khu dân cư",
+        "Xe đậu ngã 3 gây khuất tầm nhìn và ùn tắc",
+        "MẤT TTANXH",
+        "Lấn chiếm lòng đường",
+        "Đơn trình báo",
+        "hành vi giả mạo chữ ký, ngụy tài liệu, hồ sơ Hội nghị nhà chung cư và quy chế",
+        "lấn chiếm vỉa hè, lòng đường và gây ô nhiễm môi trường (khói thải)",
+        "Ô tô đậu kém ý thức",
+        "Người dân khu G5 đun bếp than để khói hun mấy trăm học sinh cả trường mầm non Hoạ Mi",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 30
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/tin-tuc",
+      "category": "news",
+      "title": "Tin tức Thành phố | iHanoi",
+      "h1s": [
+        "Tin tức & thông tin Thành phố"
+      ],
+      "h2s": [
+        "Tin mới nhất"
+      ],
+      "h3s": [
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "scroll-tabs at-start "
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow start"
+        },
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "category-tabs"
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow end"
+        }
+      ],
+      "cardCount": 7
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/ung-dung",
+      "category": "other-pages",
+      "title": "Ứng dụng liên kết | iHanoi",
+      "h1s": [
+        "Ứng dụng liên kết với iHanoi"
+      ],
+      "h2s": [],
+      "h3s": [
+        "Hanoi Next",
+        "Trường học số Quốc gia",
+        "HanoiGo",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 11
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/ban-do",
+      "category": "map",
+      "title": "Bản đồ phản ánh | iHanoi",
+      "h1s": [
+        "Bản đồ phản ánh"
+      ],
+      "h2s": [],
+      "h3s": [
+        "Phường Hoàn Kiếm",
+        "Phường Tây Mỗ",
+        "Phường Văn Miếu - Quốc Tử Giám",
+        "Phường Kim Liên",
+        "Xã Phú Xuyên",
+        "Xã An Khánh",
+        "Phường Từ Liêm",
+        "Phường Nghĩa Đô",
+        "Phường Giảng Võ",
+        "Phường Tương Mai",
+        "Xã Đông Anh",
+        "Phường Thanh Xuân",
+        "Xã Mỹ Đức",
+        "Phường Xuân Phương",
+        "Xã Sơn Đồng",
+        "Phường Hoàng Mai",
+        "Phường Hồng Hà",
+        "Xã Thanh Trì",
+        "Phường Láng",
+        "Phường Vĩnh Hưng",
+        "Phường Đống Đa",
+        "Phường Yên Nghĩa",
+        "Phường Thanh Liệt",
+        "Xã Bình Minh",
+        "Xã Phúc Thịnh",
+        "Xã Kim Anh",
+        "Phường Thượng Cát",
+        "Xã Sóc Sơn",
+        "Phường Tây Hồ",
+        "Xã Mê Linh",
+        "Xã Nội Bài",
+        "Phường Bồ Đề",
+        "Xã Thanh Oai",
+        "Xã Phúc Sơn",
+        "Xã Thuận An",
+        "Phường Vĩnh Tuy",
+        "Phường Khương Đình",
+        "Phường Tây Tựu",
+        "Phường Đại Mỗ",
+        "Phường Cửa Nam",
+        "Phường Bạch Mai",
+        "Phường Phú Diễn",
+        "Phường Việt Hưng",
+        "Phường Dương Nội",
+        "Xã Ba Vì",
+        "Xã Hưng Đạo",
+        "Xã Ô Diên",
+        "Phường Ba Đình",
+        "Phường Hai Bà Trưng",
+        "Xã Đại Thanh",
+        "Xã Tam Hưng",
+        "Xã Dân Hòa",
+        "Xã Hương Sơn",
+        "Xã Hoài Đức",
+        "Xã Dương Hòa",
+        "Xã Thiên Lộc",
+        "Xã Đa Phúc",
+        "Phường Ngọc Hà",
+        "Phường Hoàng Liệt",
+        "Phường Yên Hòa",
+        "Xã Hồng Vân",
+        "Phường Chương Mỹ",
+        "Xã Hát Môn",
+        "Xã Liên Minh",
+        "Xã Gia Lâm",
+        "Xã Quang Minh",
+        "Phường Ô Chợ Dừa",
+        "Phường Phương Liệt",
+        "Phường Cầu Giấy",
+        "Phường Phú Thượng",
+        "Phường Xuân Đỉnh",
+        "Phường Hà Đông",
+        "Xã Ứng Hòa",
+        "Xã Xuân Mai",
+        "Xã Phúc Thọ",
+        "Xã Hòa Lạc",
+        "Xã Đan Phượng",
+        "Xã Phù Đổng",
+        "Xã Vĩnh Thanh",
+        "Phường Đông Ngạc",
+        "Phường Phú Lương",
+        "Phường Kiến Hưng",
+        "Xã Nam Phù",
+        "Xã Thạch Thất",
+        "Xã Phú Cát",
+        "Phường Yên Sở",
+        "Phường Long Biên",
+        "Phường Phúc Lợi",
+        "Xã Ngọc Hồi",
+        "Xã Thượng Phúc",
+        "Xã Thường Tín",
+        "Xã Phượng Dực",
+        "Xã Chuyên Mỹ",
+        "Xã Đại Xuyên",
+        "Xã Hòa Xá",
+        "Xã Phú Nghĩa",
+        "Xã Vật Lại",
+        "Xã Suối Hai",
+        "Xã Đoài Phương",
+        "Xã Bát Tràng",
+        "Xã Yên Lãng",
+        "Xã Tiến Thắng",
+        "Xã Trung Giã",
+        "Phường Lĩnh Nam",
+        "Phường Định Công",
+        "Xã Chương Dương",
+        "Xã Vân Đình",
+        "Xã Ứng Thiên",
+        "Xã Hồng Sơn",
+        "Xã Trần Phú",
+        "Xã Hòa Phú",
+        "Xã Quảng Bị",
+        "Xã Minh Châu",
+        "Xã Quảng Oai",
+        "Xã Cổ Đô",
+        "Xã Bất Bạt",
+        "Xã Yên Bài",
+        "Phường Sơn Tây",
+        "Phường Tùng Thiện",
+        "Xã Phúc Lộc",
+        "Xã Hạ Bằng",
+        "Xã Tây Phương",
+        "Xã Yên Xuân",
+        "Xã Quốc Oai",
+        "Xã Kiều Phú",
+        "Xã Thư Lâm",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 389
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/gioi-thieu",
+      "category": "other-pages",
+      "title": "Giới thiệu | iHanoi",
+      "h1s": [
+        "Giới thiệu"
+      ],
+      "h2s": [
+        "Các tính năng nổi bật của ứng dụng",
+        "Thông tin liên hệ",
+        "Tải ứng dụng iHanoi"
+      ],
+      "h3s": [
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 2
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/tin-tuc/alarm-6148",
+      "category": "news",
+      "title": "Bài viết Thành phố | iHanoi",
+      "h1s": [
+        "DỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)"
+      ],
+      "h2s": [],
+      "h3s": [
+        "Bài viết liên quan",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 3
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/phan-anh-tthc",
+      "category": "reports",
+      "title": "Phản ánh thủ tục hành chính | iHanoi",
+      "h1s": [
+        "Phản ánh thủ tục hành chính"
+      ],
+      "h2s": [],
+      "h3s": [
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [],
+      "cardCount": 8
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=alarm",
+      "category": "news",
+      "title": "Tin tức Thành phố | iHanoi",
+      "h1s": [
+        "Tin tức & thông tin Thành phố"
+      ],
+      "h2s": [
+        "DỰ BÁO THỜI TIẾT HÀ NỘI (24/11/2026)",
+        "Tin mới nhất"
+      ],
+      "h3s": [
+        "DỰ BÁO THỜI TIẾT KHU VỰC SÂN MỸ ĐÌNH (Trong tối và đêm ngày 24/11/2026)",
+        "DỰ BÁO THỜI TIẾT HÀ NỘI (23/11/2026)",
+        "Hưởng ứng Ngày Đái tháo đường thế giới (14/11): Chủ động phòng bệnh, phát hiện sớm, ngăn ngừa biến chứng",
+        "Phát hiện sớm, điều trị đúng cách để bảo vệ sức khỏe lá phổi khỏe mạnh",
+        "TIN CẢNH BÁO DÔNG, LỐC, SÉT TRÊN PHẠM VI KHU VỰC THÀNH PHỐ HÀ NỘI",
+        "TIN CẢNH BÁO DÔNG, LỐC, SÉT, MƯA ĐÁ TRÊN KHU VỰC HÀ NỘI",
+        "TIN CẢNH BÁO DÔNG, LỐC, SÉT, MƯA ĐÁ TRÊN KHU VỰC HÀ NỘI",
+        "Người dân chủ động phòng sốt xuất huyết từ những việc nhỏ mỗi ngày",
+        "TIN CẢNH BÁO NGẬP LỤT THÀNH PHỐ HÀ NỘI. TIN PHTS LÚC 12H23 NGÀY 30/10/2026",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "scroll-tabs at-start "
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow start"
+        },
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "category-tabs"
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow end"
+        }
+      ],
+      "cardCount": 15
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=media",
+      "category": "news",
+      "title": "Tin tức Thành phố | iHanoi",
+      "h1s": [
+        "Tin tức & thông tin Thành phố"
+      ],
+      "h2s": [
+        "Tin mới nhất"
+      ],
+      "h3s": [
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "scroll-tabs at-start "
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow start"
+        },
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "category-tabs"
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow end"
+        }
+      ],
+      "cardCount": 7
+    },
+    {
+      "url": "https://congdanso.hanoi.gov.vn/tin-tuc?loai=crime",
+      "category": "news",
+      "title": "Tin tức Thành phố | iHanoi",
+      "h1s": [
+        "Tin tức & thông tin Thành phố"
+      ],
+      "h2s": [
+        "Cảnh báo vi phạm pháp luật thông qua tài khoản ngân hàng đối với doanh nghiệp, hộ kinh doanh, cá nhân",
+        "Tin mới nhất"
+      ],
+      "h3s": [
+        "Cảnh báo thủ đoạn lừa đảo đầu tư tiền mã hóa trên không gian mạng",
+        "Tài sản mã hóa trong khuôn khổ pháp luật mới: Những rủi ro người dân, doanh nghiệp cần nhận diện",
+        "Cảnh báo một số chủng mã độc đặc biệt nguy hiểm",
+        "Công an Hà Nội khuyến cáo các cơ sở kinh doanh dịch vụ lưu trú chấp hành nghiêm quy định của pháp luật về cư trú và bảo đảm an ninh, trật tự",
+        "Cảnh báo nguy cơ từ thiết bị bay không người lái (UAV)",
+        "Cảnh báo nguy cơ vi phạm pháp luật về an ninh mạng đối với doanh nghiệp, hộ kinh doanh trong quá trình chuyển đổi số",
+        "Cảnh báo vi phạm pháp luật về hành vi gây ô nhiễm môi trường trong hoạt động sản xuất, kinh doanh",
+        "Cảnh báo thủ đoạn lừa đảo đăng ký giải chạy dành cho trẻ em trên mạng xã hội",
+        "Cảnh báo thủ đoạn giả mạo cán bộ nhà nước hỗ trợ đăng ký doanh nghiệp, thuế điện tử",
+        "Liên kết nhanh",
+        "Tải ứng dụng iHanoi"
+      ],
+      "filters": [
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "scroll-tabs at-start "
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow start"
+        },
+        {
+          "tagName": "DIV",
+          "type": "",
+          "placeholder": "",
+          "className": "category-tabs"
+        },
+        {
+          "tagName": "BUTTON",
+          "type": "button",
+          "placeholder": "",
+          "className": "scroll-tabs-arrow end"
+        }
+      ],
+      "cardCount": 15
+    }
+  ],
+  "internalUrls": [
+    "https://congdanso.hanoi.gov.vn/",
+    "https://congdanso.hanoi.gov.vn/phan-anh",
+    "https://congdanso.hanoi.gov.vn/tin-tuc",
+    "https://congdanso.hanoi.gov.vn/ung-dung",
+    "https://congdanso.hanoi.gov.vn/ban-do",
+    "https://congdanso.hanoi.gov.vn/gioi-thieu",
+    "https://congdanso.hanoi.gov.vn/tin-tuc/alarm-6148",
+    "https://congdanso.hanoi.gov.vn/phan-anh-tthc",
+    "https://congdanso.hanoi.gov.vn/tin-tuc?loai=alarm",
+    "https://congdanso.hanoi.gov.vn/tin-tuc?loai=media",
+    "https://congdanso.hanoi.gov.vn/tin-tuc?loai=crime",
+    "https://congdanso.hanoi.gov.vn/tin-tuc?loai=credit",
+    "https://congdanso.hanoi.gov.vn/ung-dung/4",
+    "https://congdanso.hanoi.gov.vn/ung-dung/2",
+    "https://congdanso.hanoi.gov.vn/ung-dung/1",
+    "https://congdanso.hanoi.gov.vn/phan-anh/362979",
+    "https://congdanso.hanoi.gov.vn/phan-anh/362889",
+    "https://congdanso.hanoi.gov.vn/phan-anh/357636",
+    "https://congdanso.hanoi.gov.vn/phan-anh/360410",
+    "https://congdanso.hanoi.gov.vn/phan-anh/363997",
+    "https://congdanso.hanoi.gov.vn/phan-anh/365956",
+    "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261120.0062",
+    "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261030.0043",
+    "https://congdanso.hanoi.gov.vn/phan-anh-tthc/PATTHC.20261031.0093",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261124105619271",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123230831512",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123150916462",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin/4261123085808606",
+    "https://congdanso.hanoi.gov.vn/cong-thong-tin/426112308585524",
+    "https://congdanso.hanoi.gov.vn/tin-tuc/media-6147",
+    "https://congdanso.hanoi.gov.vn/tin-tuc/media-6146",
+    "https://congdanso.hanoi.gov.vn/tro-ly",
+    "https://congdanso.hanoi.gov.vn/tai-khoan"
+  ]
+}

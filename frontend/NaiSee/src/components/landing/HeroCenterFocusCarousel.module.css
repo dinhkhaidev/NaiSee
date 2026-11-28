@@ -1,0 +1,312 @@
+/* ============================================================================
+   NAISEE — HERO CENTER FOCUS CAROUSEL (1372x672 + PIXEL DISSOLVE ANIMATION)
+   Original wide 1372x672 dimensions + Canvas Pixel Block Dispersion
+   ============================================================================ */
+
+.pixelStage {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-block: 10px 4px;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  --slide-width: min(66vw, calc(66vh * 1372 / 672));
+  --slide-gap: 16px;
+}
+
+.cardsRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--slide-gap);
+  padding-block: 6px 12px;
+}
+
+.cardSlot {
+  flex: 0 0 var(--slide-width);
+  width: var(--slide-width);
+  aspect-ratio: 1372 / 672;
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+.centerCard {
+  z-index: 10;
+  border: 1px solid rgba(2, 62, 138, 0.16);
+  box-shadow: 0 16px 36px rgba(3, 4, 94, 0.18), 0 0 0 1px rgba(0, 180, 216, 0.25);
+}
+
+:global(.dark) .centerCard {
+  border-color: rgba(144, 224, 239, 0.22);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(72, 202, 228, 0.3);
+}
+
+.sideCard {
+  z-index: 5;
+  cursor: pointer;
+  transform: scale(0.95);
+  transition: transform 0.25s ease;
+}
+
+.sideCard:hover {
+  transform: scale(0.97);
+}
+
+/* Controls Bar (Centered below Active Slide) */
+.darkControls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+:global(html.text-lg-mode) .darkControls button {
+  min-height: 0 !important;
+  min-width: 0 !important;
+}
+
+.darkNavBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  min-height: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line, #dce4ea);
+  background: var(--surface, #ffffff);
+  color: var(--text, #273542);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(3, 4, 94, 0.08);
+  transition: all 0.2s ease;
+}
+
+.darkNavBtn:hover {
+  background: var(--bright-teal-blue, #0077b6);
+  border-color: var(--bright-teal-blue, #0077b6);
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.darkDots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 9999px;
+  background: rgba(2, 62, 138, 0.05);
+}
+
+:global(.dark) .darkDots {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.darkDot {
+  height: 8px;
+  min-height: 0;
+  width: 8px;
+  border-radius: 9999px;
+  border: none;
+  background: rgba(2, 62, 138, 0.26);
+  cursor: pointer;
+  padding: 0;
+  transition: width 320ms cubic-bezier(0.25, 1, 0.5, 1), background 320ms ease;
+}
+
+:global(.dark) .darkDot {
+  background: rgba(240, 250, 253, 0.32);
+}
+
+.darkDotActive {
+  width: 28px;
+  background: var(--bright-teal-blue, #0077b6);
+}
+
+:global(.dark) .darkDotActive {
+  background: var(--sky-aqua, #48cae4);
+}
+
+/* Separate Hero Action Bar below Slider */
+.heroActionStrip {
+  width: 100%;
+  margin: 12px auto 20px;
+  padding: 14px 20px;
+  border: 1px solid var(--line, #dce4ea);
+  border-radius: 12px;
+  background: var(--surface, #ffffff);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  box-shadow: 0 4px 14px rgba(3, 4, 94, 0.04);
+}
+
+:global(.dark) .heroActionStrip {
+  background: var(--surface, #21344d);
+  border-color: var(--line, #3d5878);
+}
+
+.heroActionCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.heroActionCopy h1 {
+  margin: 0;
+  font-family: var(--font-civic-heading), var(--font-civic-nav), system-ui, sans-serif;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 600;
+  color: var(--text, #273542);
+  line-height: 1.28;
+}
+
+.heroActionCopy p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted, #566977);
+}
+
+.heroActionButtons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.primaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border-radius: 8px;
+  background: var(--blue, #164f86);
+  color: var(--on-blue, #ffffff);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.primaryCta:hover {
+  background: var(--bright-teal-blue, #0077b6);
+  transform: translateY(-1px);
+}
+
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--blue, #164f86);
+  background: var(--surface, #ffffff);
+  color: var(--blue, #164f86);
+  font-weight: 650;
+  font-size: 0.93rem;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.secondaryCta:hover {
+  background: var(--tint, #edf4fa);
+}
+
+.lookupCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 10px;
+  color: var(--blue, #164f86);
+  font-weight: 650;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.lookupCta:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 1439px) {
+  .pixelStage {
+    --slide-width: clamp(340px, 64vw, 900px);
+    --slide-gap: 14px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .pixelStage {
+    --slide-width: clamp(320px, 80vw, 740px);
+    --slide-gap: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .pixelStage {
+    --slide-width: 100vw;
+    --slide-gap: 0px;
+    padding-block: 6px 4px;
+  }
+  .sideCard {
+    display: none;
+  }
+  .cardSlot {
+    border-radius: 0;
+    border-inline: 0;
+  }
+  .darkControls {
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .darkNavBtn {
+    width: 30px;
+    height: 30px;
+  }
+  .darkNavBtn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .darkDots {
+    gap: 6px;
+    padding: 4px 8px;
+  }
+  .darkDot {
+    width: 6px;
+    height: 6px;
+  }
+  .darkDotActive {
+    width: 20px;
+  }
+  .heroActionStrip {
+    width: 100%;
+    margin: 10px auto 16px;
+    padding: 12px 14px;
+  }
+  .heroActionButtons {
+    width: 100%;
+  }
+  .primaryCta,
+  .secondaryCta {
+    flex: 1 1 auto;
+  }
+  .lookupCta {
+    display: none;
+  }
+}

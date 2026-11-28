@@ -1,0 +1,39 @@
+{
+  "metrics2133": {
+    "isDarkDefault": false,
+    "scrollWidth": 2133,
+    "clientWidth": 2133,
+    "overflowX": false
+  },
+  "isDarkAfterToggle": true,
+  "overflowReport": {
+    "1440x900": {
+      "scrollW": 1440,
+      "clientW": 1440,
+      "hasOverflow": false
+    },
+    "1280x800": {
+      "scrollW": 1280,
+      "clientW": 1280,
+      "hasOverflow": false
+    },
+    "768x1024": {
+      "scrollW": 768,
+      "clientW": 768,
+      "hasOverflow": false
+    },
+    "390x844": {
+      "scrollW": 390,
+      "clientW": 390,
+      "hasOverflow": false
+    },
+    "360x780": {
+      "scrollW": 360,
+      "clientW": 360,
+      "hasOverflow": false
+    }
+  },
+  "volunteerRedirectedUrl": "http://localhost:3000/volunteer/login?redirect=%2Fvolunteer",
+  "consoleErrors": [],
+  "pageErrors": []
+}
